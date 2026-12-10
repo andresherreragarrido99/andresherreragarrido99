@@ -9,7 +9,7 @@
 ### 🚀 Sobre mí
 
 - 🎓  **Desarrollo de Aplicaciones Web (DAW)**.
-- 💻 Enfocado en desarrollo backend y web con **PHP**, **Javascript**, **HTML/CSS** y bases de datos.
+- 💻 Enfocado en desarrollo backend y web con **PHP**,**Laravel**, **Javascript**, **HTML/CSS** y bases de datos.
 - 🛠️ Creando proyectos prácticos y aplicando patrones de diseño.
 
 ---
